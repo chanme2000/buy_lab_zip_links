@@ -1,0 +1,28 @@
+{
+  "profile": {
+    "id": "@buy_lab.zip",
+    "avatarUrl": "/images/avatar.webp",
+    "description": "실패 없는 소비를 위한 실용주의 실험실",
+    "socials": {
+      "instagram": "https://www.instagram.com/buy_lab.zip",
+      "threads": "https://www.threads.net/@buy_lab.zip",
+      "youtube": "https://www.youtube.com/@buy_lab_zip"
+    }
+  },
+  "links": [
+    {
+      "id": 1,
+      "title": "텔레신 맥세이프 넥 마운트",
+      "hook": "유튜버들이 1인칭 시점 찍을 때 몰래 쓰는 바로 그 장비",
+      "price": "25,900원",
+      "imageUrl": "/images/item-1.webp",
+      "coupangUrl": "https://link.coupang.com/a/eCVRkqUWFU",
+      "tags": [
+        "#유튜브장비",
+        "#촬영꿀팁",
+        "#꿀템연구록",
+        "#품절주의"
+      ]
+    }
+  ]
+}
