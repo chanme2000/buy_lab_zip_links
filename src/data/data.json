@@ -4,24 +4,30 @@
     "avatarUrl": "/images/avatar.webp",
     "description": "실패 없는 소비를 위한 실용주의 실험실",
     "socials": {
-      "instagram": "https://www.instagram.com/buy_lab.zip",
-      "threads": "https://www.threads.net/@buy_lab.zip",
+      "instagram": "https://www.instagram.com/sadi_build",
+      "threads": "https://www.threads.com/@sadi_build",
       "youtube": "https://www.youtube.com/@buy_lab_zip"
     }
   },
   "links": [
     {
       "id": 1,
-      "title": "텔레신 맥세이프 넥 마운트",
-      "hook": "유튜버들이 1인칭 시점 찍을 때 몰래 쓰는 바로 그 장비",
-      "price": "25,900원",
+      "title": "신지모루 100W GaN 4포트 충전기",
+      "hook": "충전기 3개 쓰던 책상, 이거 하나로 끝났다",
+      "price": "38,900원",
       "imageUrl": "/images/item-1.webp",
-      "coupangUrl": "https://link.coupang.com/a/eCVRkqUWFU",
+      "coupangUrl": "https://link.coupang.com/a/h7O06DUAb6",
       "tags": [
-        "#유튜브장비",
-        "#촬영꿀팁",
-        "#꿀템연구록",
-        "#품절주의"
+        "#고속충전기",
+        "#GaN충전기",
+        "#멀티충전기",
+        "#4포트충전기",
+        "#노트북충전기",
+        "#접지충전기",
+        "#자취필수템",
+        "#원룸책상",
+        "#재택근무템",
+        "#쿠팡파트너스"
       ]
     }
   ]
