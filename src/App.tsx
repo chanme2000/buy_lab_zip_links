@@ -34,7 +34,7 @@ function App() {
   return (
     <div className="min-h-screen bg-gray-100/60 flex justify-center items-stretch font-sans">
       {/* Mobile-first central wrapper */}
-      <div className="w-full max-w-[480px] bg-[#F9FAFB] shadow-2xl border-x border-gray-100 flex flex-col relative min-h-screen">
+      <div className="w-full max-w-[480px] md:max-w-3xl lg:max-w-7xl bg-[#F9FAFB] shadow-2xl border-x border-gray-100 flex flex-col relative min-h-screen">
         {/* Profile Header Area */}
         <ProfileHeader profile={payload.profile} />
 

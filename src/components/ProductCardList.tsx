@@ -23,7 +23,7 @@ export const ProductCardList: React.FC<ProductCardListProps> = ({ products }) =>
   }
 
   return (
-    <div className="flex flex-col gap-3 px-6 py-2">
+    <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-3 md:gap-5 px-6 lg:px-10 py-2">
       {products.map((product) => (
         <ProductCard key={product.id} product={product} />
       ))}

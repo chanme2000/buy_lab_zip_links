@@ -25,9 +25,9 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product }) => {
       </div>
 
       {/* 2. Content Area: Image (Top aligned with Hook text) */}
-      <div className="flex items-start gap-4">
+      <div className="flex items-start gap-4 md:flex-col md:gap-3 md:flex-1">
         {/* Thumbnail Image */}
-        <div className="relative w-24 h-24 sm:w-28 sm:h-28 rounded-xl overflow-hidden bg-gray-50 shrink-0">
+        <div className="relative w-24 h-24 sm:w-28 sm:h-28 md:w-full md:h-auto md:aspect-square rounded-xl overflow-hidden bg-gray-50 shrink-0">
           <img
             src={product.imageUrl}
             alt={product.title}
@@ -38,7 +38,7 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product }) => {
         </div>
 
         {/* Text Info */}
-        <div className="flex flex-col flex-1 min-w-0">
+        <div className="flex flex-col flex-1 min-w-0 md:w-full">
           {/* Hook statement (This is where text starts, aligned with image top) */}
           <span className="text-[10px] sm:text-[16px] font-semibold text-gray-500 tracking-tight">
             {product.hook}
@@ -48,6 +48,11 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product }) => {
           <h3 className="text-sm sm:text-[18px] font-bold text-gray-900 group-hover:text-blue-600 transition-colors">
             {product.title}
           </h3>
+
+          {/* Price */}
+          <span className="mt-1.5 text-base sm:text-[20px] font-extrabold text-gray-900 tracking-tight">
+            {product.price}
+          </span>
 
           {/* Tags */}
           <div className="flex flex-wrap gap-1 mt-2.5">
