@@ -56,7 +56,6 @@ GitHub에 저장되어 화면을 렌더링할 핵심 데이터인 `data.json`의
       "id": 1,
       "title": "텔레신 맥세이프 넥 마운트",
       "hook": "유튜버들이 1인칭 시점 찍을 때 몰래 쓰는 바로 그 장비",
-      "price": "25,900원",
       "imageUrl": "/images/item-1.jpg",
       "coupangUrl": "https://link.coupang.com/a/eCVRkqUWFU",
       "tags": ["#유튜브장비", "#촬영꿀팁", "#꿀템연구록", "#품절주의"]

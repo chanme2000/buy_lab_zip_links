@@ -49,11 +49,6 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product }) => {
             {product.title}
           </h3>
 
-          {/* Price */}
-          <span className="mt-1.5 text-base sm:text-[20px] font-extrabold text-gray-900 tracking-tight">
-            {product.price}
-          </span>
-
           {/* Tags */}
           <div className="flex flex-wrap gap-1 mt-2.5">
             {product.tags.map((tag, idx) => (

@@ -15,7 +15,6 @@ export interface ProductLink {
   id: number;
   title: string;
   hook: string;
-  price: string;
   imageUrl: string;
   coupangUrl: string;
   tags: string[];
