@@ -40,26 +40,14 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product }) => {
         {/* Text Info */}
         <div className="flex flex-col flex-1 min-w-0 md:w-full">
           {/* Hook statement (This is where text starts, aligned with image top) */}
-          <span className="text-[10px] sm:text-[16px] font-semibold text-gray-500 tracking-tight">
+          <span className="text-[10px] sm:text-[16px] font-semibold text-gray-500 tracking-tight leading-snug">
             {product.hook}
           </span>
 
           {/* Title */}
-          <h3 className="text-sm sm:text-[18px] font-bold text-gray-900 group-hover:text-blue-600 transition-colors">
+          <h3 className="mt-1 text-sm sm:text-[18px] font-bold text-gray-900 group-hover:text-blue-600 transition-colors leading-snug">
             {product.title}
           </h3>
-
-          {/* Tags */}
-          <div className="flex flex-wrap gap-1 mt-2.5">
-            {product.tags.map((tag, idx) => (
-              <span
-                key={idx}
-                className="text-[9px] sm:text-[12px] font-semibold px-2 py-0.5 rounded-md bg-gray-50 text-gray-500 border border-gray-100/70"
-              >
-                {tag}
-              </span>
-            ))}
-          </div>
         </div>
       </div>
     </a>
